@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#10172a">
+<title>Quality Drops Pay | Admin Workspace</title>
+<style>
+:root{--navy:#10172a;--navy2:#1b2742;--blue:#5868f2;--blue2:#eef0ff;--bg:#f5f7fc;--ink:#182238;--muted:#71809a;--line:#e7ebf3;--green:#16865f;--amber:#946313;--white:#fff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.5 Inter,system-ui,-apple-system,Segoe UI,Arial,sans-serif}button,input,select{font:inherit}button{cursor:pointer}
+.layout{min-height:100vh;display:grid;grid-template-columns:250px 1fr}.sidebar{background:var(--navy);color:white;padding:24px 16px;display:flex;flex-direction:column;gap:26px}.brand{display:flex;align-items:center;gap:11px;padding:0 8px;font-weight:800;font-size:17px}.brandmark{width:40px;height:40px;border-radius:13px;background:linear-gradient(140deg,#6f7dff,#9b59d5);display:grid;place-items:center;font-size:20px;font-weight:900}.navlabel{padding:0 12px;color:#7f8ca8;font-size:10px;letter-spacing:.14em;font-weight:800}.nav{display:grid;gap:5px}.nav button{border:0;background:transparent;color:#b7c2d8;padding:12px;border-radius:10px;text-align:left;display:flex;align-items:center;gap:12px}.nav button:hover,.nav button.active{background:#263552;color:white}.nav .ico{width:20px;text-align:center;font-size:16px}.sidebottom{margin-top:auto;color:#9aa7bf;font-size:12px;padding:12px}.statusdot{display:inline-block;width:7px;height:7px;background:#e8b34f;border-radius:50%;margin-right:7px}.main{min-width:0}.topbar{height:72px;background:white;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 32px}.crumb{font-weight:750}.muted{color:var(--muted)}.profile{display:flex;align-items:center;gap:10px}.avatar{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:#eef0ff;color:#4d5ee3;font-weight:800}.wrap{max-width:1300px;margin:auto;padding:30px 32px 55px}.page{display:none}.page.active{display:block}.pagehead{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;margin-bottom:22px}.eyebrow{font-size:10px;color:var(--blue);font-weight:850;letter-spacing:.14em;text-transform:uppercase}.pagehead h1{font-size:27px;letter-spacing:-.7px;margin:5px 0}.pagehead p{margin:0;color:var(--muted)}.btn{border:0;background:var(--blue);color:white;padding:11px 15px;border-radius:10px;font-weight:750}.btn.secondary{background:var(--blue2);color:#4656d7}.btn.ghost{background:#f1f3f8;color:#34415b}.btn:disabled{opacity:.5;cursor:not-allowed}.banner{padding:14px 16px;border-radius:12px;background:#fff6e7;border:1px solid #f0dfbd;color:#775317;margin-bottom:18px}.banner strong{display:block;margin-bottom:2px}.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}.card{background:white;border:1px solid var(--line);border-radius:15px;padding:18px;box-shadow:0 5px 20px #1a2a4a08}.metricname{font-size:12px;color:var(--muted)}.metric{font-size:27px;font-weight:850;letter-spacing:-.7px;margin:7px 0 2px}.metricnote{font-size:11px;color:var(--muted)}.two{display:grid;grid-template-columns:1.2fr .8fr;gap:14px;margin-top:15px}.cardtitle{font-size:15px;font-weight:800;margin:0 0 12px}.actionrow{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}.status{display:inline-flex;align-items:center;padding:4px 9px;border-radius:30px;background:#fff3db;color:#8a5d0c;font-size:11px;font-weight:800}.status.green{background:#e8f7f0;color:#14734f}.status.gray{background:#eff2f7;color:#5e6a80}.tablewrap{overflow:auto}.table{width:100%;border-collapse:collapse;min-width:570px}.table th,.table td{text-align:left;padding:13px 10px;border-bottom:1px solid var(--line);font-size:12px}.table th{color:var(--muted);font-weight:750}.empty{text-align:center;color:var(--muted);padding:30px 12px}.field{display:grid;gap:6px;margin:12px 0}.field label{font-size:12px;font-weight:750}.field input,.field select,.field textarea{border:1px solid var(--line);border-radius:9px;padding:11px;background:white;width:100%;color:var(--ink)}.field textarea{min-height:90px;resize:vertical}.info{padding:13px 15px;border-radius:11px;background:#eff2ff;color:#3d4da1;font-size:12px}.detailgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.detail{padding:13px 0;border-bottom:1px solid var(--line)}.detail b{display:block;font-size:12px}.detail span{color:var(--muted);font-size:12px}.modal{display:none;position:fixed;inset:0;background:#081226bd;z-index:10;align-items:center;justify-content:center;padding:18px}.modal.open{display:flex}.dialog{background:white;border-radius:16px;padding:22px;width:min(470px,100%);box-shadow:0 20px 70px #0003}.dialog h2{margin:0 0 5px}.dialog p{color:var(--muted);font-size:12px}.close{float:right;border:0;background:#eef1f6;border-radius:8px;padding:7px 10px}.footer{padding-top:25px;color:var(--muted);font-size:11px}.footlinks{display:flex;flex-wrap:wrap;gap:16px;margin-top:8px}.footlinks button{border:0;background:none;padding:0;color:#5969db;text-decoration:underline}
+@media(max-width:950px){.layout{grid-template-columns:210px 1fr}.grid{grid-template-columns:repeat(2,1fr)}.two{grid-template-columns:1fr}}
+@media(max-width:650px){.layout{display:block}.sidebar{padding:13px 12px;gap:12px}.brand{font-size:15px}.brandmark{width:34px;height:34px}.nav{display:flex;overflow:auto}.navlabel,.sidebottom{display:none}.nav button{white-space:nowrap;padding:9px 11px;font-size:12px}.topbar{height:58px;padding:0 16px}.wrap{padding:22px 14px 38px}.pagehead{display:block}.pagehead h1{font-size:23px}.pagehead .btn{margin-top:13px}.grid{gap:9px}.card{padding:14px}.metric{font-size:22px}.detailgrid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="layout">
+<aside class="sidebar">
+ <div class="brand"><div class="brandmark">Q</div><span>Quality Drops Pay</span></div>
+ <div><div class="navlabel">WORKSPACE</div><nav class="nav">
+  <button class="active" data-page="overview"><span class="ico">▦</span>Overview</button>
+  <button data-page="payments"><span class="ico">↗</span>Payments</button>
+  <button data-page="links"><span class="ico">⌁</span>Payment links</button>
+  <button data-page="settlements"><span class="ico">⇄</span>Settlements</button>
+ </nav></div>
+ <div><div class="navlabel">MANAGEMENT</div><nav class="nav">
+  <button data-page="integration"><span class="ico">⌘</span>Integrations</button>
+  <button data-page="business"><span class="ico">▤</span>Business & privacy</button>
+  <button data-page="settings"><span class="ico">⚙</span>Settings</button>
+ </nav></div>
+ <div class="sidebottom"><span class="statusdot"></span>Prototype mode<br>Real payments are disabled</div>
+</aside>
+<main class="main">
+<header class="topbar"><div><div class="crumb">Administrator workspace</div><small class="muted">Quality Drops Pay · Uganda</small></div><div class="profile"><span class="muted">Admin access is controlled by Cloudflare Access</span><div class="avatar">QD</div></div></header>
+<div class="wrap">
+<section class="page active" id="overview">
+ <div class="pagehead"><div><div class="eyebrow">Overview</div><h1>Welcome to Quality Drops Pay</h1><p>Manage your digital-product checkout experience.</p></div><button class="btn" onclick="openModal()">＋ Create payment link</button></div>
+ <div class="banner"><strong>Prototype environment — no live funds</strong>This dashboard is a visual and integration starter. It does not currently accept payments, hold balances or initiate payouts.</div>
+ <div class="grid">
+  <div class="card"><div class="metricname">Total received</div><div class="metric">UGX 0</div><div class="metricnote">No live transactions connected</div></div>
+  <div class="card"><div class="metricname">Successful payments</div><div class="metric">0</div><div class="metricnote">Provider integration pending</div></div>
+  <div class="card"><div class="metricname">Pending settlements</div><div class="metric">UGX 0</div><div class="metricnote">Provider settlement data unavailable</div></div>
+  <div class="card"><div class="metricname">Available balance</div><div class="metric">UGX 0</div><div class="metricnote">Not a wallet or stored-value account</div></div>
+ </div>
+ <div class="two">
+  <div class="card"><h2 class="cardtitle">Quick actions</h2><p class="muted">Create a test product link or review the integration checklist.</p><div class="actionrow"><button class="btn" onclick="openModal()">Create test link</button><button class="btn secondary" onclick="showPage('integration')">Integration setup</button></div></div>
+  <div class="card"><h2 class="cardtitle">Account readiness</h2><p><span class="status">Setup required</span></p><p class="muted">Admin protection: configure Cloudflare Access<br>Payment provider: not connected<br>Merchant verification: not completed</p></div>
+ </div>
+ <div class="card" style="margin-top:15px"><h2 class="cardtitle">Recent activity</h2><div class="empty">No payment activity. Real transaction records will appear only after a provider integration is completed and verified.</div></div>
+</section>
+<section class="page" id="payments">
+ <div class="pagehead"><div><div class="eyebrow">Transactions</div><h1>Payments</h1><p>Review payment events reported by your payment provider.</p></div></div>
+ <div class="info">Payment records are not yet connected. Never treat a browser redirect or screenshot as proof of payment; verify the provider's signed server notification.</div>
+ <div class="card" style="margin-top:15px"><div class="tablewrap"><table class="table"><thead><tr><th>Reference</th><th>Customer</th><th>Product</th><th>Amount</th><th>Status</th></tr></thead><tbody><tr><td colspan="5" class="empty">No verified transactions yet.</td></tr></tbody></table></div></div>
+</section>
+<section class="page" id="links">
+ <div class="pagehead"><div><div class="eyebrow">Checkout</div><h1>Payment links</h1><p>Create sample product links while the provider connection is being prepared.</p></div><button class="btn" onclick="openModal()">＋ Create test link</button></div>
+ <div class="info">Test links generated here are labels for demonstration only. They are not payable and must not be sent to customers as checkout links.</div>
+ <div class="card" style="margin-top:15px"><div id="linkList" class="empty">No test links created in this browser session.</div></div>
+</section>
+<section class="page" id="settlements">
+ <div class="pagehead"><div><div class="eyebrow">Payouts</div><h1>Settlements</h1><p>View settlement preferences and provider-reported payouts.</p></div></div>
+ <div class="banner"><strong>No payout connection</strong>Quality Drops Pay does not currently receive or transfer funds. Settlement is handled by the contracted provider directly to the verified merchant account, subject to its supported methods and schedule.</div>
+ <div class="card"><div class="detailgrid"><div class="detail"><b>Preferred destination</b><span>Ugandan bank account — not connected</span></div><div class="detail"><b>Mobile money</b><span>MTN Mobile Money Uganda — availability to be confirmed with provider</span></div><div class="detail"><b>Settlement timing</b><span>Determined by provider contract</span></div><div class="detail"><b>Current status</b><span><span class="status">Not configured</span></span></div></div></div>
+</section>
+<section class="page" id="integration">
+ <div class="pagehead"><div><div class="eyebrow">Developer setup</div><h1>Payment integration</h1><p>Provider-neutral integration plan with secure defaults.</p></div></div>
+ <div class="banner"><strong>Live checkout is intentionally disabled</strong>A provider has not been selected or contracted. Do not enter API keys into this page or into frontend JavaScript.</div>
+ <div class="card"><h2 class="cardtitle">Required integration steps</h2>
+  <div class="detail"><b>1. Select a licensed payment provider</b><span>Confirm Uganda merchant onboarding, supported customer payment methods, fees, refunds, settlement currencies and payout destinations in writing.</span></div>
+  <div class="detail"><b>2. Hosted checkout</b><span>Your server creates a checkout session. Customers enter payment details only on the provider's hosted page.</span></div>
+  <div class="detail"><b>3. Signed webhook verification</b><span>Your server verifies the provider signature, timestamp and event identity before changing an order to paid.</span></div>
+  <div class="detail"><b>4. Idempotency and reconciliation</b><span>Prevent duplicate processing and reconcile provider transactions against settlement reports.</span></div>
+  <div class="detail"><b>5. Secrets and audit trail</b><span>Keep credentials in server-side environment secrets. Log administrator actions without storing sensitive payment data.</span></div>
+ </div>
+ <div class="info" style="margin-top:14px">Backend starter endpoints are deliberately fail-closed until a provider adapter, credentials, signature verification and test approval are configured.</div>
+</section>
+<section class="page" id="business">
+ <div class="pagehead"><div><div class="eyebrow">Transparency</div><h1>Business & privacy</h1><p>Draft disclosures for review before public launch.</p></div></div>
+ <div class="banner"><strong>Draft information — complete and obtain legal review</strong>Replace every bracketed placeholder with verified business information. Do not publish this as a final legal policy until reviewed for your actual business and data practices.</div>
+ <div class="card"><h2 class="cardtitle">About Quality Drops Pay</h2><p>Quality Drops Pay is a proposed merchant checkout interface intended to help its owner sell digital products. Payment processing, customer verification and settlement services, if enabled, will be provided by a separately contracted payment provider. Quality Drops Pay is not a bank, e-money issuer or licensed payment service provider.</p>
+ <h2 class="cardtitle" style="margin-top:22px">Privacy notice — draft</h2><p>When the service is launched, it may process information needed to fulfil digital-product orders, respond to support requests, prevent fraud and maintain transaction records. The final notice must identify the responsible legal entity, data collected, purposes and lawful basis, recipients including the payment provider, retention periods, security measures, user rights, complaint process and contact details.</p>
+ <p><b>Business/legal name:</b> [Insert registered legal name]</p><p><b>Business address:</b> [Insert business address]</p><p><b>Privacy contact:</b> [Insert monitored email address]</p><p><b>Data protection contact:</b> [Insert details, if applicable]</p>
+ <h2 class="cardtitle" style="margin-top:22px">Terms of service — draft topics</h2><ul><li>Products sold and delivery method</li><li>Pricing, currency, taxes and payment-provider terms</li><li>Digital delivery, refunds, cancellations and support</li><li>Prohibited use, service availability and liability limits</li><li>Governing law and dispute-resolution process</li></ul>
+ <div class="info">For Uganda, confirm applicable obligations under the Data Protection and Privacy Act and Regulations, consumer and tax rules, and the National Payment Systems framework with qualified local counsel and relevant authorities.</div>
+ </div>
+</section>
+<section class="page" id="settings">
+ <div class="pagehead"><div><div class="eyebrow">Configuration</div><h1>Settings</h1><p>Basic workspace details and deployment security.</p></div></div>
+ <div class="card"><div class="field"><label>Platform name</label><input value="Quality Drops Pay" readonly></div><div class="field"><label>Business model</label><input value="Merchant sales of digital products — proposed" readonly></div><div class="field"><label>Deployment address</label><input value="quality-drops-pay.djizeerunkx21062002.workers.dev" readonly></div><div class="field"><label>Administrator security</label><input value="Cloudflare Access must be configured before private use" readonly></div><div class="info">This static dashboard does not implement its own authentication. Protect the entire admin hostname with Cloudflare Access and allow only an approved administrator email. Do not rely on a hidden URL as security.</div></div>
+</section>
+<div class="footer">© <span id="year"></span> Quality Drops Pay · Prototype · Not a bank, wallet or licensed payment service.<div class="footlinks"><button onclick="showPage('business')">About & privacy</button><button onclick="showPage('business')">Terms (draft)</button><button onclick="showPage('business')">Contact details (to be completed)</button></div></div>
+</div></main></div>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="dialog"><button class="close" onclick="closeModal()">Close</button><h2 id="modalTitle">Create test product link</h2><p>Creates a local demonstration entry only. It cannot accept payment.</p><div class="field"><label for="product">Product name</label><input id="product" placeholder="e.g. DJ Drop Pack"></div><div class="field"><label for="amount">Price (UGX)</label><input id="amount" type="number" min="1" placeholder="25000"></div><button class="btn" onclick="createLink()">Create test link</button></div></div>
+<script>
+const pages=[...document.querySelectorAll('.page')];
+function showPage(id){pages.forEach(p=>p.classList.toggle('active',p.id===id));document.querySelectorAll('.nav button').forEach(b=>b.classList.toggle('active',b.dataset.page===id));window.scrollTo({top:0,behavior:'smooth'});}
+document.querySelectorAll('.nav button').forEach(b=>b.addEventListener('click',()=>showPage(b.dataset.page)));
+function openModal(){document.getElementById('modal').classList.add('open')}
+function closeModal(){document.getElementById('modal').classList.remove('open')}
+function createLink(){const name=document.getElementById('product').value.trim(),amount=Number(document.getElementById('amount').value);if(!name||!Number.isFinite(amount)||amount<=0){alert('Enter a product name and a valid amount.');return}const item=document.createElement('div');item.style.cssText='padding:14px;border-bottom:1px solid #e7ebf3;display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap';const left=document.createElement('div');const strong=document.createElement('strong');strong.textContent=name;const small=document.createElement('div');small.className='muted';small.textContent='UGX '+amount.toLocaleString('en-UG');left.append(strong,small);const tag=document.createElement('span');tag.className='status';tag.textContent='Test only — not payable';item.append(left,tag);const list=document.getElementById('linkList');if(list.classList.contains('empty')){list.classList.remove('empty');list.textContent=''}list.append(item);closeModal();document.getElementById('product').value='';document.getElementById('amount').value='';showPage('links')}
+document.getElementById('year').textContent=new Date().getFullYear();document.getElementById('modal').addEventListener('click',e=>{if(e.target.id==='modal')closeModal()});
+</script>
+</body></html>
